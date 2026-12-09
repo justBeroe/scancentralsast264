@@ -1,0 +1,22 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+trigger:
+- main
+
+variables:
+  System.Debug: true
+  NODE_TLS_REJECT_UNAUTHORIZED: '0'
+
+pool:
+ name: Default
+#  demands:
+#    - Agent.Name -equals UP636306
+
+steps:
+- script: echo Hello, TEST world!
+  displayName: 'Run a one-line script'
+
+
