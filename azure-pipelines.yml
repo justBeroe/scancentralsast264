@@ -25,8 +25,14 @@ steps:
     sscUrl: 'http://up636306:7777/beroe'
     sscCiToken: 'ZTQ3ZWEyZTctZTA0NS00NDFiLTkzYTktYzlhZWE5Y2UxNDg1'
     buildTool: 'none'
+    uploadToSSC: true
+    applicationIdentifierType: 'byId'
+    applicationVersionId: '34'
+
 # Start with a minimal pipeline that you can customize to build and deploy your code.
 # Add steps that build, run tests, deploy, and more:
 # https://aka.ms/yaml
+
+
 
 
