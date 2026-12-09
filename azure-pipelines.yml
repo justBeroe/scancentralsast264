@@ -1,7 +1,5 @@
 # Starter pipeline
-# Start with a minimal pipeline that you can customize to build and deploy your code.
-# Add steps that build, run tests, deploy, and more:
-# https://aka.ms/yaml
+
 
 trigger:
 - main
@@ -16,7 +14,19 @@ pool:
 #    - Agent.Name -equals UP636306
 
 steps:
-- script: echo Hello, TEST world!
-  displayName: 'Run a one-line script'
+- script: echo Hello, TEST before SC SAST scan!
+  displayName: 'Run a SC SAST scan'
+
+
+- task: FortifyScanCentralSAST@7
+  inputs:
+    scanCentralCtrlUrl: 'http://UP636306:7888/scancentral-ctrl/'
+    scanCentralClientToken: 'YjY2ODBjNzEtNTBhYy00NjUwLThlODctODE1Y2ZmZTU3MjA3'
+    sscUrl: 'http://up636306:7777/beroe'
+    sscCiToken: 'ZTQ3ZWEyZTctZTA0NS00NDFiLTkzYTktYzlhZWE5Y2UxNDg1'
+    buildTool: 'none'
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
 
 
