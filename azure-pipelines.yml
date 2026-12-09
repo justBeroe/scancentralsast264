@@ -21,7 +21,7 @@ steps:
 - task: FortifyScanCentralSAST@7
   inputs:
     scanCentralCtrlUrl: 'http://UP636306:7888/scancentral-ctrl/'
-    scanCentralClientToken: 'YjY2ODBjNzEtNTBhYy00NjUwLThlODctODE1Y2ZmZTU3MjA3'
+    scanCentralClientToken: 'fortify'
     sscUrl: 'http://up636306:7777/beroe'
     sscCiToken: 'ZTQ3ZWEyZTctZTA0NS00NDFiLTkzYTktYzlhZWE5Y2UxNDg1'
     buildTool: 'none'
